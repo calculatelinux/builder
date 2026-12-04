@@ -1,7 +1,12 @@
 # Calculate name=world format=world
 
+#?in(os_linux_pkglist, CB1)!=#
+sddm
+#in#
+
 #?in(os_linux_pkglist, CB3)!=#
 #-world(#-cl_pass_file-#)-#
+!!sddm:0
 !!wcm:0
 !!wf-shell:0
 #in#

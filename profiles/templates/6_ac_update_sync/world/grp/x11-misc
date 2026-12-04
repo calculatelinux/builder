@@ -2,7 +2,6 @@
 
 #?in(os_linux_pkglist, CB1)!=#
 pcmanfm-qt
-sddm
 #in#
 
 #?in(os_linux_pkglist, CB2)!=#
@@ -13,7 +12,6 @@ sddm
 !!obconf-qt:0
 !!pcmanfm-qt:0
 !!primus:0
-!!sddm:0
 !!unclutter-xfixes:0
 #in#
 
