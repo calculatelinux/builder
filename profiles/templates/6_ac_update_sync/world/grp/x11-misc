@@ -12,6 +12,7 @@ pcmanfm-qt
 !!obconf-qt:0
 !!pcmanfm-qt:0
 !!primus:0
+!!safeeyes:0
 !!unclutter-xfixes:0
 #in#
 
@@ -19,5 +20,6 @@ pcmanfm-qt
 bumblebee
 notification-daemon
 primus
+safeeyes
 unclutter-xfixes
 #in#
