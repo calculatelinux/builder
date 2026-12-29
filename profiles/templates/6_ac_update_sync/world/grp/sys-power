@@ -2,7 +2,6 @@
 
 #?in(os_linux_pkglist, CB3)!=#
 acpilight
-tlp
 upower
 #in#
 
