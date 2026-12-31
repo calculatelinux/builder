@@ -11,6 +11,7 @@ scala-bin
 !!pypy3-exe-bin:*
 !!pypy-exe*
 !!python:*
+!!zig:0.15
 
 !!regina-rexx:0
 !!scala-bin:0
